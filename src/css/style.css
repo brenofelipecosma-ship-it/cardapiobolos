@@ -1,0 +1,18 @@
+body {
+  background: linear-gradient(135deg, #fff5f5 0%, #fed7aa 100%);
+}
+
+.cake-card {
+  transition: all 0.2s ease-in-out;
+}
+
+.cake-card:hover {
+  border-color: #f472b6;
+  box-shadow: 0 4px 6px -1px rgba(236, 72, 153, 0.08);
+}
+
+/* Esconde as setas padrão do campo number em alguns navegadores para um visual mais limpo */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1;
+}
